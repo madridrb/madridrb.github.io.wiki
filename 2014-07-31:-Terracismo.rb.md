@@ -12,6 +12,8 @@ Terracismo.rb es más minimalista; no hay charla ni ponente, vamos directamente 
 
 ## Apúntense
 
-Apuntarse es completamente opcional y no da obligación a nada. Nos viene bien saber quién se apunta al terracismo para avisar al local si somos muchos. Puedes usar tu nick the github, tu handler de twitter, o cosas alocadas como tu nombre.
+Apuntarse es completamente opcional y no obliga ni da derecho a nada. Pero nos ayuda en la organización de los eventos. (Por ejemplo, si mucha gente se apunta a un terracismo tendríamos que avistar al local). 
+
+Si tienes pensado venir, [edita esta página y añádete a la lista](_edit) . Puedes usar tu nick the github, tu handler de twitter, o cosas alocadas como tu nombre.
 
 * @otikik
