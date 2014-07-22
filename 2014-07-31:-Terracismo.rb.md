@@ -20,3 +20,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * @arctarus
 * @vierarb
 * [@based_err3](https://github.com/luismiramirez)
+* [@fesotovi](https://twitter.com/fesotovi)
