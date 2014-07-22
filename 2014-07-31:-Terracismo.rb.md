@@ -14,7 +14,7 @@ Terracismo.rb es más minimalista; no hay charla ni ponente, vamos directamente 
 
 Apuntarse es completamente opcional y no obliga ni da derecho a nada. Pero nos ayuda en la organización de los eventos. (Por ejemplo, si mucha gente se apunta a un terracismo tendríamos que avistar al local). 
 
-Si tienes pensado venir, [edita esta página y añádete a la lista](/_edit) . Puedes usar tu nick the github, tu handler de twitter, o cosas alocadas como tu nombre.
+Si tienes pensado venir, [edita esta página y añádete a la lista](https://github.com/madridrb/madridrb.github.io/wiki/2014-07-31:-Terracismo.rb/_edit) . Puedes usar tu nick the github, tu handler de twitter, o cosas alocadas como tu nombre.
 
 * @otikik
 * @arctarus
