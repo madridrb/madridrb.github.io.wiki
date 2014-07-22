@@ -17,3 +17,4 @@ Apuntarse es completamente opcional y no obliga ni da derecho a nada. Pero nos a
 Si tienes pensado venir, [edita esta página y añádete a la lista](_edit) . Puedes usar tu nick the github, tu handler de twitter, o cosas alocadas como tu nombre.
 
 * @otikik
+* @arctarus
