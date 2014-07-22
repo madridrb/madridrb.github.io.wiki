@@ -19,3 +19,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](_edit) . Pu
 * @otikik
 * @arctarus
 * @vierarb
+* [@based_err3](https://github.com/luismiramirez)
