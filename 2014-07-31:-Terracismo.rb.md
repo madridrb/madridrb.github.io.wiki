@@ -23,3 +23,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@fesotovi](https://twitter.com/fesotovi)
 * [@Juanchote](https://twitter.com/Juanchote)
 * @javvarcar
+* [@paucc](https://twitter.com/paucc) (quizás)
