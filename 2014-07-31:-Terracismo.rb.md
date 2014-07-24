@@ -26,3 +26,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@paucc](https://twitter.com/paucc) (quizás)
 * [@amaiac](https://github.com/amaia)
 * Andrés Barriga
+* @samlown
