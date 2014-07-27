@@ -27,3 +27,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@amaiac](https://github.com/amaia)
 * Andrés Barriga
 * @samlown
+* Gustavo Caso
