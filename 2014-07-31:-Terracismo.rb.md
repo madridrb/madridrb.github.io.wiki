@@ -16,7 +16,6 @@ Apuntarse es completamente opcional y no obliga ni da derecho a nada. Pero nos a
 
 Si tienes pensado venir, [edita esta página y añádete a la lista](https://github.com/madridrb/madridrb.github.io/wiki/2014-07-31:-Terracismo.rb/_edit) . Puedes usar tu nick the github, tu handler de twitter, o cosas alocadas como tu nombre.
 
-* @otikik
 * @vierarb
 * [@based_err3](https://github.com/luismiramirez)
 * [@fesotovi](https://twitter.com/fesotovi)
