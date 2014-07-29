@@ -26,3 +26,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * Andrés Barriga
 * @samlown
 * Gustavo Caso
+* [@lascar](https://github.com/lascar)
