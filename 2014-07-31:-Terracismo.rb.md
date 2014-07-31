@@ -26,4 +26,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * <strike>@samlown</strike>
 * Gustavo Caso
 * [@lascar](https://github.com/lascar)
-* @colgado (mi primer terracismo.rb!!!)
+* [@colgado](http://twitter.com/colgado) (mi primer terracismo.rb!!!)
