@@ -17,3 +17,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@otikik](http://twitter.com/otikik)
 * [@joseferrer](http://twitter.com/joseferrer)
 * [@etdsoft](http://twitter.com/etdsoft)
+* [@fesotovi](http://twitter.com/fesotovi)
