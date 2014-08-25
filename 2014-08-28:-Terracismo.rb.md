@@ -18,3 +18,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@joseferrer](http://twitter.com/joseferrer)
 * [@etdsoft](http://twitter.com/etdsoft)
 * [@fesotovi](http://twitter.com/fesotovi)
+* [@aalbagarcia](http://twitter.com/aalbagarcia)
