@@ -22,3 +22,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@lascar](http://github.com/lascar)
 * [@josema_guzman](http://twitter.com/josema_guzman)
 * [@_Bartman_](http://twitter.com/_Bartman_)
+* [@CarlosSicre](http://twitter.com/CarlosSicre)
