@@ -20,3 +20,5 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@fesotovi](http://twitter.com/fesotovi)
 * [@aalbagarcia](http://twitter.com/aalbagarcia)
 * [@lascar](http://github.com/lascar)
+* [@josema_guzman](http://twitter.com/josema_guzman)
+* [@_Bartman_](http://twitter.com/_Bartman_)
