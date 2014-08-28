@@ -25,3 +25,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@CarlosSicre](http://twitter.com/CarlosSicre)
 * [@etnlmy](http://github.com/etnlmy)
 * [@josep_egea](http://twitter.com/josep_egea)
+* [@gootyfer](http://twitter.com/gootyfer)
