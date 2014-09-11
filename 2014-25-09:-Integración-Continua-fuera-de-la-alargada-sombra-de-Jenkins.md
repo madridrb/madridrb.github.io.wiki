@@ -49,3 +49,5 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@lascar](https://github.com/lascar)
 * [@javiervidal](https://twitter.com/javiervidal)
 * [@juanyque](https://twitter.com/juanyque)
+* [@carlossanchezp](https://twitter.com/carlossanchezp)
+* [@martincabrera](https://twitter.com/martincabrera)
