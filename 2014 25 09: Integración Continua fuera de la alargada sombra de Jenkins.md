@@ -51,3 +51,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@juanyque](https://twitter.com/juanyque)
 * [@carlossanchezp](https://twitter.com/carlossanchezp)
 * [@martincabrera](https://twitter.com/martincabrera)
+* [@amaiac](https://twitter.com/amaiac)
