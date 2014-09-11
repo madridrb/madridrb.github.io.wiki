@@ -46,3 +46,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@mgryszko](https://twitter.com/mgryszko)
 * [@fesotovi](https://twitter.com/fesotovi)
 * [@colgado](https://twitter.com/colgado)
+* [@lascar](https://github.com/lascar)
