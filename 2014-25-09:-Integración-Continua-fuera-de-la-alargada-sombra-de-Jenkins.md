@@ -14,11 +14,16 @@ Vivo en Bronxtoles y puedes encontrarme en [twitter](https://twitter.com/pacoguz
 
 ## Ofrecido por
 
-![Bebanjo](http://madridrb.github.io/images/sponsors/bebanjo.png)
-![ProRuby team](http://madridrb.github.io/images/sponsors/proruby.png)
-![The cocktail](http://madridrb.github.io/images/sponsors/tck.png)
-![ASP Gems](http://madridrb.github.io/images/sponsors/aspgems.png)
-![Lextrend](http://madridrb.github.io/images/sponsors/lextrend.png)
+[![Bebanjo](http://madridrb.github.io/images/sponsors/bebanjo.png)](http://bebanjo.com)
+&nbsp;&nbsp;&nbsp;
+[![ProRuby team](http://madridrb.github.io/images/sponsors/proruby.png)](http://www.prorubyteam.com/)
+&nbsp;&nbsp;&nbsp;
+[![The cocktail](http://madridrb.github.io/images/sponsors/tck.png)](http://the-cocktail.com/)
+
+
+[![ASP Gems](http://madridrb.github.io/images/sponsors/aspgems.png)](http://aspgems.com)
+&nbsp;&nbsp;&nbsp;
+[![Lextrend](http://madridrb.github.io/images/sponsors/lextrend.png)](http://www.lextrend.com/)
 
 
 ## Apúntense
