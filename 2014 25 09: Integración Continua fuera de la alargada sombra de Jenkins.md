@@ -38,3 +38,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@christos](https://twitter.com/christos)
 * [@arctarus](https://twitter.com/arctarus)
 * [@EnriqueSanchezB](http://twitter.com/EnriqueSanchezB)
+* [@joseferrer](https://twitter.com/joseferrer)
