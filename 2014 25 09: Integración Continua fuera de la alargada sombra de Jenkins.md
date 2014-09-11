@@ -18,11 +18,11 @@ Vivo en Bronxtoles y puedes encontrarme en [twitter](https://twitter.com/pacoguz
 &nbsp;&nbsp;&nbsp;
 [![ProRuby team](http://madridrb.github.io/images/sponsors/proruby.png)](http://www.prorubyteam.com/)
 &nbsp;&nbsp;&nbsp;
+
 [![The cocktail](http://madridrb.github.io/images/sponsors/tck.png)](http://the-cocktail.com/)
-
-
-[![ASP Gems](http://madridrb.github.io/images/sponsors/aspgems.png)](http://aspgems.com)
 &nbsp;&nbsp;&nbsp;
+[![ASP Gems](http://madridrb.github.io/images/sponsors/aspgems.png)](http://aspgems.com)
+
 [![Lextrend](http://madridrb.github.io/images/sponsors/lextrend.png)](http://www.lextrend.com/)
 
 
