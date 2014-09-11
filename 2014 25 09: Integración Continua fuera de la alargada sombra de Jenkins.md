@@ -40,3 +40,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@EnriqueSanchezB](http://twitter.com/EnriqueSanchezB)
 * [@joseferrer](https://twitter.com/joseferrer)
 * [@etdsoft](https://twitter.com/etdsoft)
+* [@manupaisable](https://twitter.com/manupaisable)
