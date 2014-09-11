@@ -1,0 +1,22 @@
+| Fecha     | Hora  | Lugar |
+|-----------|-------|-------|
+|2014-09-25 | 20:00 | [The Irish Rover](http://www.theirishrover.com/) @ [Avenida de Brasil, 7](https://www.google.com/maps/place/The+Irish+Rover/@40.454843,-3.693945,17z/data=!3m1!4b1!4m2!3m1!1s0xd422902b93a59c5:0xac5dccb9e6db0dd5) |
+
+## Integración Continua fuera de la alargada sombra de Jenkins
+
+En [BeBanjo](http://www.bebanjo.com/) algunas de nuestras aplicaciones tienen suites de tests, llamémoslas "curiosas", y por unas o por otras la agilidad en el desarrollo se estaba viendo afectad por una Integración Continua que no estaba a la altura. Os contaré nuestra andadura hacia una solución que creemos escalable y ágil sin muchas pretensiones; pero con detalles técnicos que me han parecido muy interesantes.
+
+## Paco Guzmán ([@pacoguzman](https://twitter.com/pacoguzman))
+
+Conozco Rails desde hace unos pocos de años, desde su versión 1.2.6. Ingeniero Superior de Telecomunicaciones nunca me sentí cómodo con las ondas ni procesando señales con Matlab. Pongo todas mis ganas y entusiasmo haciendo desarrollo web y mucho deporte. Me puedo picar contigo en Strava en un santiamén.
+
+Vivo en Bronxtoles y puedes encontrarme en [twitter](https://twitter.com/pacoguzman) o en [github](https://github.com/pacoguzman).
+
+## Apúntense
+
+Apuntarse es completamente opcional y no obliga ni da derecho a nada. Pero nos ayuda en la organización de los eventos. (Por ejemplo, si mucha gente se apunta al terracismo tendríamos que avisar al local). 
+
+Si tienes pensado venir, [edita esta página y añádete a la lista](_edit) . Puedes usar tu nick the github, tu handler de twitter, o cosas alocadas como tu nombre.
+
+* [@otikik](http://twitter.com/otikik)
+* [@pacoguzman](http://twitter.com/pacoguzman)
