@@ -12,6 +12,15 @@ Conozco Rails desde hace unos pocos de años, desde su versión 1.2.6. Ingeniero
 
 Vivo en Bronxtoles y puedes encontrarme en [twitter](https://twitter.com/pacoguzman) o en [github](https://github.com/pacoguzman).
 
+## Ofrecido por
+
+![Bebanjo](http://madridrb.github.io/images/sponsors/bebanjo.png)
+![ProRuby team](http://madridrb.github.io/images/sponsors/proruby.png)
+![The cocktail](http://madridrb.github.io/images/sponsors/tck.png)
+![ASP Gems](http://madridrb.github.io/images/sponsors/aspgems.png)
+![Lextrend](http://madridrb.github.io/images/sponsors/lextrend.png)
+
+
 ## Apúntense
 
 Apuntarse es completamente opcional y no obliga ni da derecho a nada. Pero nos ayuda en la organización de los eventos. (Por ejemplo, si mucha gente se apunta al terracismo tendríamos que avisar al local). 
