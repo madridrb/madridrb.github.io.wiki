@@ -35,3 +35,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@otikik](http://twitter.com/otikik)
 * [@pacoguzman](http://twitter.com/pacoguzman)
 * [@xuanxu](http://twitter.com/xuanxu)
+* [@christos](https://twitte.com/christos)
