@@ -43,3 +43,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@manupaisable](https://twitter.com/manupaisable)
 * [@based_err3](https://twitter.com/based_err3)
 * [@vierarb](https://twitter.com/vierarb)
+* [@mgryszko](https://twitter.com/mgryszko)
