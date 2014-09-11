@@ -47,3 +47,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@fesotovi](https://twitter.com/fesotovi)
 * [@colgado](https://twitter.com/colgado)
 * [@lascar](https://github.com/lascar)
+* [@javiervidal](https://twitter.com/javiervidal)
