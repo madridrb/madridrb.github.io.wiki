@@ -57,3 +57,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@patriciagao](https://twitter.com/patriciagao)
 * [@amoyse](https://twitter.com/amoyse)
 * [@GustavoCsso](http://gustavocaso.github.io)
+* [@Juanxote](http://twitter.com/Juanxote)
