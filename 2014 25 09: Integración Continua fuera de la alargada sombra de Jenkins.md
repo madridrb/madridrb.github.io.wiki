@@ -59,3 +59,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@GustavoCsso](http://gustavocaso.github.io)
 * [@Juanxote](http://twitter.com/Juanxote)
 * [@makiolo](https://twitter.com/makiolo)
+* [@josep_egea](https://twitter.com/josep_egea)
