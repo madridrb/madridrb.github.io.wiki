@@ -61,3 +61,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@makiolo](https://twitter.com/makiolo)
 * [@josep_egea](https://twitter.com/josep_egea)
 * [@azaru](https://twitter.com/azaru)
+* [@jamarinhidalgo](https://twitter.com/jamarinhidalgo)
