@@ -62,3 +62,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@josep_egea](https://twitter.com/josep_egea)
 * [@azaru](https://twitter.com/azaru)
 * [@jamarinhidalgo](https://twitter.com/jamarinhidalgo)
+* [@diec123](https://twitter.com/diec123)
