@@ -67,3 +67,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@serabe](https://twitter.com/serabe)
 * [@mroguzman](https://twitter.com/mroguzman)
 * [@alexdev_](https://twitter.com/alexdev_) || [@alexperezpaya](https://github.com/alexperezpaya) 
+* [@laura_morillo](http://twitter.com/laura_morillo)
