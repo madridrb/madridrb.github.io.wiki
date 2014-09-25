@@ -65,3 +65,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@diec123](https://twitter.com/diec123)
 * [@oinak](https://twitter.com/oinak)
 * [@serabe](https://twitter.com/serabe)
+* [@mroguzman](https://twitter.com/mroguzman)
