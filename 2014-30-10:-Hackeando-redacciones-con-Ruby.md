@@ -28,7 +28,7 @@ David Cabo es un ingeniero informático que, después de diez años en trabajos 
 
 Apuntarse es completamente opcional y no obliga ni da derecho a nada. Pero nos ayuda en la organización de los eventos. (Por ejemplo, si mucha gente se apunta tendríamos que avisar al local). 
 
-Si tienes pensado venir, [edita esta página y añádete a la lista](https://github.com/madridrb/madridrb.github.io/wiki/2014-25-09%3A-Integraci%C3%B3n-Continua-fuera-de-la-alargada-sombra-de-Jenkins/_edit) . Puedes usar tu nick the github, tu handler de twitter, o cosas alocadas como tu nombre.
+Si tienes pensado venir, [edita esta página y añádete a la lista](https://github.com/madridrb/madridrb.github.io/wiki/2014-30-10:-Hackeando-redacciones-con-Ruby/_edit) . Puedes usar tu nick the github, tu handler de twitter, o cosas alocadas como tu nombre.
 
 * [@otikik](http://twitter.com/otikik)
 * [@dcabo](https://twitter.com/dcabo)
