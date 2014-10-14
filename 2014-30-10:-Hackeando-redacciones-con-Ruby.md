@@ -35,3 +35,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@fesotovi](https://twitter.com/fesotovi)
 * [@amaia](https://github.com/amaia)
 * [@lascar](https://github.com/lascar)
+* [@ferblape](https://twitter.com/ferblape)
