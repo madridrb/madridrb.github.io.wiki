@@ -34,3 +34,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@dcabo](https://twitter.com/dcabo)
 * [@fesotovi](https://twitter.com/fesotovi)
 * [@amaia](https://github.com/amaia)
+* [@lascar](https://github.com/lascar)
