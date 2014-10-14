@@ -1,0 +1,34 @@
+| Fecha     | Hora  | Lugar |
+|-----------|-------|-------|
+|2014-10-25 | 20:00 | [The Irish Rover](http://www.theirishrover.com/) @ [Avenida de Brasil, 7](https://www.google.com/maps/place/The+Irish+Rover/@40.454843,-3.693945,17z/data=!3m1!4b1!4m2!3m1!1s0xd422902b93a59c5:0xac5dccb9e6db0dd5) |
+
+## Hackeando redacciones con Ruby
+
+El Open Data prometía abrir las administraciones a los ciudadanos y generar una ola de transparencia. Pero los datos más jugosos no están en la superficie, esperando para ser tratados de forma estructurada y en formatos reutilizables, sino que se esconden en tablas imposibles y PDFs puñeteros. Hablaremos de cómo aplicar Ruby a la extracción y tratamiento de información pública para realizar investigaciones (con ejemplos internacionales y del trabajo que realizamos en [Civio](http://www.civio.es/)) y cómo los informáticos se han convertido en un elemento indispensable –y codiciado- en las redacciones. 
+
+## David Cabo ([@dcabo](https://twitter.com/dcabo))
+
+David Cabo es un ingeniero informático que, después de diez años en trabajos aburridos para otros, decidió dedicarse a tiempo completo a intentar aplicar la tecnología para mejorar la participación y la rendición de cuentas en España. Ahora trabaja junto a periodistas en la Fundación [Civio](http://www.civio.es/) creando proyectos como [El Indultómetro](http://www.elindultometro.es/), [Dónde van mis impuestos](http://dondevanmisimpuestos.es/) o [Quién Manda](http://quienmanda.es/).
+
+## Ofrecido por
+
+[![Bebanjo](http://madridrb.github.io/images/sponsors/bebanjo.png)](http://bebanjo.com)
+&nbsp;&nbsp;&nbsp;
+[![ProRuby team](http://madridrb.github.io/images/sponsors/proruby.png)](http://www.prorubyteam.com/)
+&nbsp;&nbsp;&nbsp;
+
+[![The cocktail](http://madridrb.github.io/images/sponsors/tck.png)](http://the-cocktail.com/)
+&nbsp;&nbsp;&nbsp;
+[![ASP Gems](http://madridrb.github.io/images/sponsors/aspgems.png)](http://aspgems.com)
+
+[![Lextrend](http://madridrb.github.io/images/sponsors/lextrend.png)](http://www.lextrend.com/)
+
+
+## Apúntense
+
+Apuntarse es completamente opcional y no obliga ni da derecho a nada. Pero nos ayuda en la organización de los eventos. (Por ejemplo, si mucha gente se apunta tendríamos que avisar al local). 
+
+Si tienes pensado venir, [edita esta página y añádete a la lista](https://github.com/madridrb/madridrb.github.io/wiki/2014-25-09%3A-Integraci%C3%B3n-Continua-fuera-de-la-alargada-sombra-de-Jenkins/_edit) . Puedes usar tu nick the github, tu handler de twitter, o cosas alocadas como tu nombre.
+
+* [@otikik](http://twitter.com/otikik)
+* [@dcabo](https://twitter.com/dcabo)
