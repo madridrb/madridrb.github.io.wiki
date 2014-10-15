@@ -41,3 +41,5 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@martincabrera](https://twitter.com/martincabrera)
 * [@joseferrer](https://twitter.com/joseferrer)
 * [@xuanxu](https://twitter.com/xuanxu)
+* [@camumino](https://github.com/camumino)
+
