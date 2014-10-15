@@ -44,4 +44,5 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@camumino](https://github.com/camumino)
 * [@jamarinhidalgo](https://twitter.com/jamarinhidalgo)
 * davidz
+* [@moises_macia](https://twitter.com/moises_macia)
 
