@@ -36,3 +36,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@amaia](https://github.com/amaia)
 * [@lascar](https://github.com/lascar)
 * [@ferblape](https://twitter.com/ferblape)
+* [@javiervidal](https://twitter.com/javiervidal)
