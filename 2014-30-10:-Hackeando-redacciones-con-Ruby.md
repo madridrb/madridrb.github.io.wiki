@@ -39,3 +39,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@javiervidal](https://twitter.com/javiervidal)
 * [@diec123](https://twitter.com/diec123)
 * [@martincabrera](https://twitter.com/martincabrera)
+* [@joseferrer](https://twitter.com/joseferrer)
