@@ -49,3 +49,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@javimbk](https://twitter.com/javimbk)
 * [@santiriera626](https://github.com/santiriera626)
 * Gustavo Caso
+* [@ciscou](https://github.com/ciscou)
