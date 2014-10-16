@@ -50,3 +50,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@santiriera626](https://github.com/santiriera626)
 * Gustavo Caso
 * [@ciscou](https://github.com/ciscou)
+* [@colgado](https://twitter.com/colgado)
