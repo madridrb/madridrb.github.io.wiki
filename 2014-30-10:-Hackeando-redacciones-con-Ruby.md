@@ -51,3 +51,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * Gustavo Caso
 * [@ciscou](https://github.com/ciscou)
 * [@colgado](https://twitter.com/colgado)
+* [@lorenzoplanas](https://twitter.com/lorenzoplanas)
