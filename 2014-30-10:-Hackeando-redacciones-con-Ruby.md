@@ -54,3 +54,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@lorenzoplanas](https://twitter.com/lorenzoplanas)
 * [@kavajaga](https://twitter.com/kavajaga)
 * [@elobatoss](https://twitter.com/elobatoss)
+* [@raulmarcosl](https://twitter.com/raulmarcosl)
