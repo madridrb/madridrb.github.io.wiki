@@ -58,3 +58,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@researcheneur](https://twitter.com/researcheneur)
 * [@josep_egea](https://twitter.com/josep_egea)
 * [@pablolavegui](https://twitter.com/pablolavegui)
+* [@_abnz](https://twitter.com/_abnz)
