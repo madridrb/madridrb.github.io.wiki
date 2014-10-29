@@ -64,3 +64,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * Jorge Ruiz
 * [@juancho](https://twitter.com/juanchote)
 * JRodriguez
+* [@acid_janko](https://twitter.com/acid_janko)
