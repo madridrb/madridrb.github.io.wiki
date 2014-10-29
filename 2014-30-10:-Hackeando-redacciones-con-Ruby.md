@@ -60,3 +60,5 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@pablolavegui](https://twitter.com/pablolavegui)
 * [@_abnz](https://twitter.com/_abnz)
 * [@eLafo](https://twitter.com/elafo)
+* [@javiersevilla](https://twitter.com/javiersevilla)
+* Jorge Ruiz
