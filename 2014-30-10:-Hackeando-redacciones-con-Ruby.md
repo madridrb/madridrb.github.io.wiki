@@ -67,3 +67,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@acid_janko](https://twitter.com/acid_janko)
 * [@laura_morillo](https://twitter.com/laura_morillo)
 * [@jorgesanzx](https://twitter.com/jorgesanzx)
+* [@arctarus](https://twitter.com/arctarus)
