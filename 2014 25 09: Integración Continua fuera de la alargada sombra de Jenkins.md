@@ -3,6 +3,8 @@
 |2014-09-25 | 20:00 | [The Irish Rover](http://www.theirishrover.com/) @ [Avenida de Brasil, 7](https://www.google.com/maps/place/The+Irish+Rover/@40.454843,-3.693945,17z/data=!3m1!4b1!4m2!3m1!1s0xd422902b93a59c5:0xac5dccb9e6db0dd5) |
 
 ## Integración Continua fuera de la alargada sombra de Jenkins
+### [Ver vídeo en Vimeo](https://vimeo.com/110343463/)
+
 
 En [BeBanjo](http://www.bebanjo.com/) algunas de nuestras aplicaciones tienen suites de tests, llamémoslas "curiosas", y por unas o por otras la agilidad en el desarrollo se estaba viendo afectad por una Integración Continua que no estaba a la altura. Os contaré nuestra andadura hacia una solución que creemos escalable y ágil sin muchas pretensiones; pero con detalles técnicos que me han parecido muy interesantes.
 
