@@ -35,3 +35,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@ciscou](http://twitter.com/ciscou)
 * [@lascar](http://github.com/lascar)
 * [@fesotovi](http://twitter.com/fesotovi)
+* [@etdsoft](http://twitter.com/etdsoft)
