@@ -37,3 +37,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@fesotovi](http://twitter.com/fesotovi)
 * [@etdsoft](http://twitter.com/etdsoft)
 * [@licysca](https://twitter.com/Licysca)
+* [@vierarb](https://twitter.com/vierarb)
