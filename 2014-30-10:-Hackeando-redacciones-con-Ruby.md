@@ -4,6 +4,8 @@
 
 ## Hackeando redacciones con Ruby
 
+### [Slides en DropBox](https://dl.dropboxusercontent.com/u/531246/Periodismo%20y%20Ruby.pdf)
+
 El Open Data prometía abrir las administraciones a los ciudadanos y generar una ola de transparencia. Pero los datos más jugosos no están en la superficie, esperando para ser tratados de forma estructurada y en formatos reutilizables, sino que se esconden en tablas imposibles y PDFs puñeteros. Hablaremos de cómo aplicar Ruby a la extracción y tratamiento de información pública para realizar investigaciones (con ejemplos internacionales y del trabajo que realizamos en [Civio](http://www.civio.es/)) y cómo los informáticos se han convertido en un elemento indispensable –y codiciado- en las redacciones. 
 
 ## David Cabo ([@dcabo](https://twitter.com/dcabo))
