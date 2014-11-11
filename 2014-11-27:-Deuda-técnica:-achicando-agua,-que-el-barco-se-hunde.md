@@ -39,3 +39,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@licysca](https://twitter.com/Licysca)
 * [@vierarb](https://twitter.com/vierarb)
 * [@colgado](http://github.com/nando)
+* [@joseferrer](http://twitter.com/joseferrer)
