@@ -40,3 +40,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@vierarb](https://twitter.com/vierarb)
 * [@colgado](http://github.com/nando)
 * [@joseferrer](http://twitter.com/joseferrer)
+* [@juanyque](http://twitter.com/juanyque)
