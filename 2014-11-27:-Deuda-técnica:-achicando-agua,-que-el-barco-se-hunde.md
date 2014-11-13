@@ -41,3 +41,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@colgado](http://github.com/nando)
 * [@joseferrer](http://twitter.com/joseferrer)
 * [@juanyque](http://twitter.com/juanyque)
+* [@diec123](http://twitter.com/diec123)
