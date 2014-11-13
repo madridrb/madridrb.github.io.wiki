@@ -42,3 +42,5 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@joseferrer](http://twitter.com/joseferrer)
 * [@juanyque](http://twitter.com/juanyque)
 * [@diec123](http://twitter.com/diec123)
+* [@rsanvidal] (http://twitter.com/rsanvidal)
+* [braisomary@gmail.com] (braisomary@gmail.com)
