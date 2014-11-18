@@ -2,7 +2,12 @@
 |-----------|-------|-------|
 |2014-10-30 | 20:00 | [The Irish Rover](http://www.theirishrover.com/) @ [Avenida de Brasil, 7](https://www.google.com/maps/place/The+Irish+Rover/@40.454843,-3.693945,17z/data=!3m1!4b1!4m2!3m1!1s0xd422902b93a59c5:0xac5dccb9e6db0dd5) |
 
+
 ## Hackeando redacciones con Ruby
+
+---
+
+### [Ver vídeo en Vimeo](https://vimeo.com/111778599)
 
 ### [Slides en DropBox](https://dl.dropboxusercontent.com/u/531246/Periodismo%20y%20Ruby.pdf)
 
