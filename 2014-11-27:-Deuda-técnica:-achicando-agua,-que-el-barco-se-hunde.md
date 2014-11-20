@@ -49,3 +49,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@jamarinhidalgo](http://twitter.com/jamarinhidalgo)
 * [@carlossanchezp](https://twitter.com/carlossanchezp)
 * [@Rebequilla_p](https://twitter.com/Rebequilla_p)
+* [@amaiac](https://twitter.com/amaiac)
