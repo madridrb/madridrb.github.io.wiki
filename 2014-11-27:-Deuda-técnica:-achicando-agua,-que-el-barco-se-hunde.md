@@ -46,3 +46,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@eLobatoss](http://twitter.com/eLobatoss)
 * [braisomary@gmail.com] (braisomary@gmail.com)
 * [alia-del-crys](rocio.fdez.diaz.meco@gmail.com)
+* [@jamarinhidalgo](http://twitter.com/jamarinhidalgo)
