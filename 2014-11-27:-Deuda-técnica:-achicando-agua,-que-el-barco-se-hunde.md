@@ -50,3 +50,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@carlossanchezp](https://twitter.com/carlossanchezp)
 * [@Rebequilla_p](https://twitter.com/Rebequilla_p)
 * [@amaiac](https://twitter.com/amaiac)
+* [@josep_egea](https://twitter.com/josep_egea)
