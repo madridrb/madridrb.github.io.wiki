@@ -52,3 +52,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@amaiac](https://twitter.com/amaiac)
 * [@josep_egea](https://twitter.com/josep_egea)
 * [Marvin](marvin@gounplugged.co)
+* [@jorgesanzx](http://twitter.com/jorgesanzx)
