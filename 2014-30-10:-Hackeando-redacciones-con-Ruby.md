@@ -75,3 +75,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@laura_morillo](https://twitter.com/laura_morillo)
 * [@jorgesanzx](https://twitter.com/jorgesanzx)
 * [@arctarus](https://twitter.com/arctarus)
+* [@pepetox](https://twitter.com/pepetox)
