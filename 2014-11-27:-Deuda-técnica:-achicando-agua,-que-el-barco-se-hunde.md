@@ -57,3 +57,5 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [Julio](julio.perera@hotmail.de)
 * [Marwan](mriachi.imba2014@student.ie.edu)
 * [Erkan](eerman.imba2014@student.ie.edu)
+* [@juanignaciosl](https://twitter.com/juanignaciosl)
+* [@nhpatt](https://twitter.com/nhpatt)
