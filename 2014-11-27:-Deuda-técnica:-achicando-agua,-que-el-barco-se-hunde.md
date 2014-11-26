@@ -59,3 +59,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [Erkan](eerman.imba2014@student.ie.edu)
 * [@juanignaciosl](https://twitter.com/juanignaciosl)
 * [@nhpatt](https://twitter.com/nhpatt)
+* [@mroguzman] (https://twitter.com/mroguzman)
