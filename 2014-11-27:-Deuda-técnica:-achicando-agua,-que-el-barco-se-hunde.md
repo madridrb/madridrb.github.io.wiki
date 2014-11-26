@@ -54,3 +54,6 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [Marvin](marvin@gounplugged.co)
 * [@jorgesanzx](http://twitter.com/jorgesanzx)
 * [@nolita](http://twitter.com/nolita)
+* [Julio](julio.perera@hotmail.de)
+* [Marwan](mriachi.imba2014@student.ie.edu)
+* [Erkan](eerman.imba2014@student.ie.edu)
