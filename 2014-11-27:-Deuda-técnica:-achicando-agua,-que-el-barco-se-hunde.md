@@ -53,3 +53,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@josep_egea](https://twitter.com/josep_egea)
 * [Marvin](marvin@gounplugged.co)
 * [@jorgesanzx](http://twitter.com/jorgesanzx)
+* [@nolita](http://twitter.com/nolita)
