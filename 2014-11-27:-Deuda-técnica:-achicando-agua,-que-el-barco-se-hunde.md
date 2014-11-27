@@ -62,3 +62,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@mroguzman] (https://twitter.com/mroguzman)
 * [@stevenleeg](https://twitter.com/stevenleeg)
 * [@sergioshernand](https://twitter.com/sergioshernand)
+* davidz
