@@ -76,4 +76,3 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@jorgesanzx](https://twitter.com/jorgesanzx)
 * [@arctarus](https://twitter.com/arctarus)
 * [@pepetox](https://twitter.com/pepetox)
-* [@_abnz](https://twitter.com/@_abnz)
