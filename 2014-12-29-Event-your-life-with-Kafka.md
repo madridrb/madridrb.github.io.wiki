@@ -4,10 +4,7 @@
 
 ## Event your life with Kafka
 
-En esta charla analizaremos un poco qué es Apache Kafka[1], qué problemas trata de resolver, lo compararemos a alto nivel con otras posibles soluciones, veremos algunos ejemplos de configuracion y como usarlo desde Ruby mediante Poseidon[2]. Y luego beberemos unas cañas para celebrar mi primera charla ever :D
-
-[1] http://kafka.apache.org/
-[2] https://github.com/bpot/poseidon
+En esta charla analizaremos un poco qué es [Apache Kafka](http://kafka.apache.org/), qué problemas trata de resolver, lo compararemos a alto nivel con otras posibles soluciones, veremos algunos ejemplos de configuración y como usarlo desde Ruby mediante [Poseidon](https://github.com/bpot/poseidon). Y luego beberemos unas cañas para celebrar mi primera charla ever :D
 
 ## Mari Carmen Gutierrez De La Ossa ([@valakirka](https://twitter.com/valakirka))
 
@@ -30,7 +27,7 @@ bio: Me llamo Mari y soy desarrolladora Ruby desde hace 4 años. Actualmente viv
 
 Apuntarse es completamente opcional y no obliga ni da derecho a nada. Pero nos ayuda en la organización de los eventos. (Por ejemplo, si mucha gente se apunta tendríamos que avisar al local). 
 
-Si tienes pensado venir, [edita esta página y añádete a la lista](https://github.com/madridrb/madridrb.github.io/wiki/2014-11-27:-Deuda-t%C3%A9cnica:-achicando-agua,-que-el-barco-se-hunde/_edit) . Puedes usar tu nick the github, tu handler de twitter, o cosas alocadas como tu nombre.
+Si tienes pensado venir, [edita esta página y añádete a la lista](https://github.com/madridrb/madridrb.github.io/wiki/2014-12-29-Event-your-life-with-Kafka/_edit). Puedes usar tu nick the github, tu handler de twitter, o cosas alocadas como tu nombre.
 
 * [@otikik](http://twitter.com/otikik)
 * [@valakirka](https://twitter.com/valakirka)
