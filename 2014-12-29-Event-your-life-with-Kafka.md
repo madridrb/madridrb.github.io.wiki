@@ -39,3 +39,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@porras](https://twitter.com/porras)
 * [@Serabe](https://twitter.com/Serabe)
 * [@xuanxu](https://twitter.com/xuanxu)
+* [@supercoco9](https://twitter.com/supercoco9)
