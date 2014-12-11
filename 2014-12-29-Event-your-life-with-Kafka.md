@@ -33,3 +33,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@valakirka](https://twitter.com/valakirka)
 * [@amaiac](https://twitter.com/amaiac)
 * [@rnaveiras](https://twitter.com/rnaveiras)
+* [@oinak](https://twitter.com/oinak)
