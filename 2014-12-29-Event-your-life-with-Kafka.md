@@ -38,3 +38,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@colgado](https://twitter.com/colgado)
 * [@porras](https://twitter.com/porras)
 * [@Serabe](https://twitter.com/Serabe)
+* [@xuanxu](https://twitter.com/xuanxu)
