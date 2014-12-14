@@ -48,3 +48,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@marcelinollano](https://twitter.com/marcelinollano)
 * [@carlossanchezp](https://twitter.com/carlossanchezp)
 * [@ArturoHerrero](https://twitter.com/ArturoHerrero)
+* [@_pablo_alonso](https://twitter.com/_pablo_alonso)
