@@ -47,3 +47,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@vierarb](https://twitter.com/vierarb)
 * [@marcelinollano](https://twitter.com/marcelinollano)
 * [@carlossanchezp](https://twitter.com/carlossanchezp)
+* [@ArturoHerrero](https://twitter.com/ArturoHerrero)
