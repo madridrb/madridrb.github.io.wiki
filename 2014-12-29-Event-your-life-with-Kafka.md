@@ -46,3 +46,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@jorgesanzx](https://twitter.com/jorgesanzx)
 * [@vierarb](https://twitter.com/vierarb)
 * [@marcelinollano](https://twitter.com/marcelinollano)
+* [@carlossanchezp](https://twitter.com/carlossanchezp)
