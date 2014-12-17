@@ -50,3 +50,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@ArturoHerrero](https://twitter.com/ArturoHerrero)
 * [@_pablo_alonso](https://twitter.com/_pablo_alonso)
 * [@cavalle](http://goatse.ch)
+* [@dhh](http://www.youtube.com/watch?v=dQw4w9WgXcQ)
