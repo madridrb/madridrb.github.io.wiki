@@ -43,7 +43,6 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@christos](https://twitter.com/christos)
 * [@doktor500](https://twitter.com/doktor500)
 * [@eLafo](https://twitter.com/elafo)
-* [@jorgesanzx](https://twitter.com/jorgesanzx)
 * [@vierarb](https://twitter.com/vierarb)
 * [@marcelinollano](https://twitter.com/marcelinollano)
 * [@carlossanchezp](https://twitter.com/carlossanchezp)
