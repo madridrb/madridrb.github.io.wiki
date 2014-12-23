@@ -51,3 +51,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@cavalle](http://goatse.ch)
 * [@dhh](http://www.youtube.com/watch?v=dQw4w9WgXcQ)
 * [@gootyfer](http://twitter.com/gootyfer)
+* [@joseferrer](http://twitter.com/joseferrer)
