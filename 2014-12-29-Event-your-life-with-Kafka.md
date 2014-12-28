@@ -54,3 +54,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@joseferrer](http://twitter.com/joseferrer)
 * [@borjagvo](http://twitter.com/borjagvo)
 * [@jamarinhidalgo](http://twitter.com/jamarinhidalgo)
+* [@javier_dev](http://twitter.com/javier_dev)
