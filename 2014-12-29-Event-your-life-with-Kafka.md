@@ -55,6 +55,5 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@borjagvo](http://twitter.com/borjagvo)
 * [@jamarinhidalgo](http://twitter.com/jamarinhidalgo)
 * [@javier_dev](http://twitter.com/javier_dev)
-* [@lhitokiri]
+* [@lhitokiri](http://twitter.con/lhitokiri)
 * [@xaibot](https://twitter.com/xaibot)
-(http://twitter.con/lhitokiri)
