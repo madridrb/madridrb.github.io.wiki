@@ -38,3 +38,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@lascar](http://github.com/lascar)
 * [@manupaisable](http://twitter.com/manupaisable)
 * @samlown
+* [@ferblape](https://twitter.com/ferblape)
