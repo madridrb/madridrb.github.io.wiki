@@ -39,3 +39,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@manupaisable](http://twitter.com/manupaisable)
 * @samlown
 * [@ferblape](https://twitter.com/ferblape)
+* [@josep_egea](https://twitter.com/josep_egea)
