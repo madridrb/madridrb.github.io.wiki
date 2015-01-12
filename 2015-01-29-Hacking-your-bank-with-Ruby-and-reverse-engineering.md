@@ -42,4 +42,5 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@josep_egea](https://twitter.com/josep_egea)
 * [@joseferrer](https://twitter.com/joseferrer)
 * [@jamarinhidalgo](https://twitter.com/jamarinhidalgo)
+* [@ciscou](https://twitter.com/ciscou)
 
