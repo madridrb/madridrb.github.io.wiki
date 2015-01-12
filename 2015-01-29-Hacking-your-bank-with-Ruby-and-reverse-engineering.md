@@ -40,3 +40,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * @samlown
 * [@ferblape](https://twitter.com/ferblape)
 * [@josep_egea](https://twitter.com/josep_egea)
+* [@joseferrer](https://twitter.com/joseferrer)
