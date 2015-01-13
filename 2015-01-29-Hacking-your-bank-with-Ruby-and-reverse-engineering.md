@@ -22,6 +22,7 @@ Javier Cuevas es CEO de [Diacode](http://diacode.com/), empresa de consultoría 
 [![ASP Gems](http://madridrb.github.io/images/sponsors/aspgems.png)](http://aspgems.com)
 
 [![Lextrend](http://madridrb.github.io/images/sponsors/lextrend.png)](http://www.lextrend.com/)
+[![Codecantor](http://madridrb.github.io/images/sponsors/codecantor.png)](http://codecantor.com/)
 
 ## Apúntense
 
