@@ -44,4 +44,5 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@jamarinhidalgo](https://twitter.com/jamarinhidalgo)
 * [@ciscou](https://twitter.com/ciscou)
 * David Z
+* [@vierarb](https://twitter.com/vierarb)
 
