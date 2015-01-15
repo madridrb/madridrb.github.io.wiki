@@ -47,4 +47,5 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@ciscou](https://twitter.com/ciscou)
 * David Z
 * [@vierarb](https://twitter.com/vierarb)
+* [@colgado](https://twitter.com/colgado)
 
