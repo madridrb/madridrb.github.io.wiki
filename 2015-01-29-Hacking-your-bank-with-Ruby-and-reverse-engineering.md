@@ -49,4 +49,5 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@vierarb](https://twitter.com/vierarb)
 * [@colgado](https://twitter.com/colgado)
 * [@fesotovi](https://twitter.com/fesotovi)
+* [@javiacei](https://twitter.com/javiacei)
 
