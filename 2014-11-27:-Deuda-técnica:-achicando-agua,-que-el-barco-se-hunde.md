@@ -4,6 +4,8 @@
 
 ## Deuda técnica: achicando agua, que el barco se hunde
 
+### [Ver vídeo en Vimeo](https://vimeo.com/117102377)
+
 El concepto de deuda técnica no es nuevo. En todos los proyectos quien más quien menos, tenemos deuda técnica, pero ¿dónde se encuentra? ¿de dónde viene? ¿por qué se crea? y sobre todo, ¿se puede gestionar? Contaré cuáles han sido mis experiencias a lo largo de mi vida como desarrollador y lo que he aprendido durante este tiempo.
 
 ## Javier Lafora ([@eLafo](https://twitter.com/elafo))
