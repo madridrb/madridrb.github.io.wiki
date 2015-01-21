@@ -53,4 +53,5 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@moises_macia](https://twitter.com/moises_macia)
 * [@raulmarcosl](https://twitter.com/raulmarcosl)
 * [@jsayar](https://twitter.com/jsayar)
+* [@diec123](https://twitter.com/diec123)
 
