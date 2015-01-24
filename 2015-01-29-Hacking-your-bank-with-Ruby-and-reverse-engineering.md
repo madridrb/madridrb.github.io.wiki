@@ -55,3 +55,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@jsayar](https://twitter.com/jsayar)
 * [@diec123](https://twitter.com/diec123)
 * [@spejman](https://twitter.com/spejman)
+* [@sergiogomez](https://twitter.com/sergiogomez)
