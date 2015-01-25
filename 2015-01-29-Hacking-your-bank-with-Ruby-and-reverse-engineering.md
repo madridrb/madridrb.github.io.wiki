@@ -57,3 +57,5 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@spejman](https://twitter.com/spejman)
 * [@sergiogomez](https://twitter.com/sergiogomez)
 * [@ch3lu](https://twitter.com/ch3lu)
+* [@DazLamas](https://twitter.com/DazLamas)
+
