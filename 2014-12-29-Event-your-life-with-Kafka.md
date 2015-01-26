@@ -4,6 +4,8 @@
 
 ## Event your life with Kafka
 
+### [Ver vídeo en Vimeo](https://vimeo.com/117742863)
+
 En esta charla analizaremos un poco qué es [Apache Kafka](http://kafka.apache.org/), qué problemas trata de resolver, lo compararemos a alto nivel con otras posibles soluciones, veremos algunos ejemplos de configuración y como usarlo desde Ruby mediante [Poseidon](https://github.com/bpot/poseidon). Y luego beberemos unas cañas para celebrar mi primera charla ever :D
 
 ## Mari Carmen Gutierrez De La Ossa ([@valakirka](https://twitter.com/valakirka))
