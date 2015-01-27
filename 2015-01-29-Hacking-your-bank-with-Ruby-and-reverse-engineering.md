@@ -61,3 +61,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@arctarus](https://twitter.com/arctarus)
 * [@santiriera626](https://github.com/santiriera626)
 * [@camumino](https://twitter.com/camumino)
+* [@pepetrigo](https://twitter.com/pepetrigo)
