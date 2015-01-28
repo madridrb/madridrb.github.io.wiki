@@ -64,4 +64,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@pepetrigo](https://twitter.com/pepetrigo)
 * [@jcollazos89](https://twitter.com/jcollazos89)
 * [@ddiegomez](https://twitter.com/ddiegomez)
-* [@juanchote](https://twitter.com/juanchote)
+* [@juanxote](https://twitter.com/juanxote)
