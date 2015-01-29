@@ -65,3 +65,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@ddiegomez](https://twitter.com/ddiegomez)
 * [@juanxote](https://twitter.com/juanxote)
 * [@rrasmo](https://twitter.com/rrasmo)
+* [@sergioshernand](https://twitter.com/sergioshernand)
