@@ -34,7 +34,6 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@otikik](http://twitter.com/otikik)
 * [@javier_dev](http://twitter.com/javier_dev)
 * [@carlossanchezp](https://twitter.com/carlossanchezp)
-* [@paraujof](https://twitter.com/paraujof)
 * [@martincabrera](http://twitter.com/martincabrera)
 * [@javivelasco](http://twitter.com/javivelasco)
 * [@lascar](http://github.com/lascar)
