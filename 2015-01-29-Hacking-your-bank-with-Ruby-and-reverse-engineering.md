@@ -66,3 +66,4 @@ Si tienes pensado venir, [edita esta página y añádete a la lista](https://git
 * [@rrasmo](https://twitter.com/rrasmo)
 * [@sergioshernand](https://twitter.com/sergioshernand)
 * [@patriciagao](https://twitter.com/patriciagao)
+* [@licysca](https://twitter.com/Licysca)
