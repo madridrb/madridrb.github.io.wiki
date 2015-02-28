@@ -4,7 +4,7 @@
 
 ## Hacking your bank with Ruby and reverse engineering
 
-### [Vídeo en Vimeo](https://vimeo.com/119837070)
+### [Vídeo en Vimeo](https://vimeo.com/120834134)
 
 Os contaremos la historia que hay detrás de [bank_scrap](https://github.com/ismaGNU/bank_scrap), una gema Ruby para acceder a información bancaria como transacciones o saldos de diferentes bancos. Desde como utilizamos ingeniería inversa sobre una aplicación móvil, hasta como creamos una abstracción para ampliar bank_scrap a múltiples bancos.
 
